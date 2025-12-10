@@ -1,3 +1,0 @@
-F:/TRAINING/ImGuiGlfwOpenGl/build/CMakeFiles/ImGuiDemo.dir
-F:/TRAINING/ImGuiGlfwOpenGl/build/CMakeFiles/ALL_BUILD.dir
-F:/TRAINING/ImGuiGlfwOpenGl/build/CMakeFiles/ZERO_CHECK.dir
